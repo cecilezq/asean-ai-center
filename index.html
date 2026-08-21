@@ -4,6 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ASEAN AI Innovation Center · 东盟AI创新中心</title>
+<meta name="description" content="ASEAN AI Innovation Center — Runjian (M) Sdn Bhd. Opened 22 July 2026 in Kuala Lumpur. 东盟AI创新中心：润建股份在吉隆坡设立的区域AI能力中心。">
+<meta name="author" content="Runjian Co., Ltd.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Runjian · ASEAN AI Innovation Center">
+<meta property="og:title" content="ASEAN AI Innovation Center · 东盟AI创新中心">
+<meta property="og:description" content="Opened 22 July 2026 in Kuala Lumpur. Where products incubated in China are localised, proven and scaled across ASEAN. 2026年7月22日于吉隆坡揭牌。">
+<meta property="og:image" content="__SITE_URL__/og-image.jpg">
+<meta property="og:url" content="__SITE_URL__/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 88 88'%3E%3Ccircle cx='44' cy='44' r='44' fill='%231D2C6A'/%3E%3Cg fill='%23fff'%3E%3Crect x='8' y='30' width='72' height='5'/%3E%3Crect x='6' y='40' width='76' height='5'/%3E%3Crect x='8' y='50' width='72' height='5'/%3E%3C/g%3E%3C/svg%3E">
 <style>
 :root{
   --brand:#0052D9; --brand-deep:#1B2D6A; --brand-lift:#0052D9; --brand-bright:#7FB4FF;
@@ -20,8 +30,9 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 body{background:var(--surround);font-family:var(--sans);color:var(--ink);overflow:hidden;-webkit-font-smoothing:antialiased}
-#viewport{position:fixed;inset:0;display:grid;place-items:center}
-#stage{width:1280px;height:720px;position:relative;transform-origin:center center;overflow:hidden;
+#viewport{position:fixed;inset:0;overflow:hidden}
+#stage{width:1280px;height:720px;position:absolute;left:50%;top:50%;
+  transform:translate(-50%,-50%) scale(var(--s,1));transform-origin:center center;overflow:hidden;
   background:var(--paper);box-shadow:0 24px 80px rgba(0,0,0,.62)}
 .slide{position:absolute;inset:0;padding:50px 68px 48px;display:none;flex-direction:column;background:var(--paper)}
 .slide.active{display:flex;animation:slideIn .42s ease both}
@@ -342,6 +353,13 @@ svg text.s-zh{font-family:var(--cjk)}
 #langbadge{position:fixed;left:18px;bottom:14px;z-index:50;font-size:11px;letter-spacing:.1em;
   text-transform:uppercase;font-weight:800;color:rgba(255,255,255,.55);background:rgba(255,255,255,.08);
   border-radius:20px;padding:5px 12px;transition:opacity .6s}
+#rotate{position:fixed;inset:0;z-index:70;display:none;place-items:center;text-align:center;
+  background:var(--surround);color:rgba(255,255,255,.82);font-family:var(--cjk);padding:32px}
+body.cramped #rotate{display:grid}
+#rotate .rbox{max-width:300px}
+#rotate .ric{font-size:40px;margin-bottom:18px}
+#rotate p{color:rgba(255,255,255,.7);font-size:14px;line-height:1.6}
+#rotate b{color:#fff;display:block;font-size:16px;margin-bottom:8px}
 #hint{position:fixed;right:18px;bottom:14px;z-index:50;font-size:11px;letter-spacing:.08em;
   color:rgba(255,255,255,.4);text-transform:uppercase;font-weight:600;transition:opacity .6s}
 
@@ -860,6 +878,9 @@ body.editing svg .draw{stroke-dashoffset:0!important;animation:none!important}
 </div>
 </div>
 
+<div id="rotate"><div class="rbox"><div class="ric">📱↻</div>
+  <b>Rotate your phone · 请横屏观看</b>
+  <p>This deck is 16:9. Turn your device sideways for full size.<br>本演示为 16:9，横过来看更清楚。<br><br>Tap the left or right half of the screen to change slides.<br>点击屏幕左半／右半即可翻页。</p></div></div>
 <div id="langbadge">EN + 中文</div>
 <div id="hint">← → navigate · L language · E edit · ? help</div>
 
@@ -901,7 +922,9 @@ body.editing svg .draw{stroke-dashoffset:0!important;animation:none!important}
 
   function fit(){
     var pad = editing ? 44 : 0;
-    stage.style.transform='scale('+Math.min(window.innerWidth/1280,(window.innerHeight-pad)/720)+')';
+    var s = Math.min(window.innerWidth/1280, (window.innerHeight-pad)/720);
+    stage.style.setProperty('--s', s);
+    document.body.classList.toggle('cramped', window.innerWidth < 620 && window.innerHeight > window.innerWidth);
   }
   window.addEventListener('resize',fit); fit();
 
