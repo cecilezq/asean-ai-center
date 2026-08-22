@@ -39,5 +39,5 @@ exported file, then commit and push.
 
 ## Still to fill in
 
-- Slide 13 contact email (orange placeholder in the deck)
+- Slide 13 application email (orange placeholder in the deck)
 - `__SITE_URL__` in the meta tags, per step 2 above
