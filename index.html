@@ -214,7 +214,7 @@ a:focus-visible,button:focus-visible,[contenteditable]:focus-visible{
 .slide.photo a:focus-visible,.slide.dark a:focus-visible,.applybar a:focus-visible{outline-color:#fff}
 a.sitelink .zh{display:inline;font-size:1em;font-weight:750;color:var(--brand);margin:0}
 
-.applybar{display:grid;grid-template-columns:1.25fr 1fr 1.55fr 1fr;gap:24px;align-items:center;
+.applybar{display:grid;grid-template-columns:1.5fr .85fr 1.45fr .95fr;gap:22px;align-items:center;
   background:var(--brand);border-radius:12px;padding:14px 22px}
 .applybar .ab-lab{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;
   font-weight:800;color:rgba(255,255,255,.62);margin-bottom:6px}
@@ -226,6 +226,12 @@ body.lang-both .applybar .ab-lab .zh::before{content:" · "}
 .applybar .ab-mail{font-size:20px;font-weight:800;color:#fff;letter-spacing:-.015em;overflow-wrap:anywhere;
   text-decoration:none;display:block;line-height:1.15}
 .applybar .ab-mail:hover{text-decoration:underline}
+.applybar .ab-li{display:inline-flex;align-items:center;gap:7px;margin-top:9px;
+  color:rgba(255,255,255,.88);text-decoration:none;font-size:12px;font-weight:650;
+  background:rgba(255,255,255,.14);padding:5px 10px;border-radius:6px}
+.applybar .ab-li:hover{background:rgba(255,255,255,.24);color:#fff}
+.applybar .ab-li .liico{flex:none}
+.applybar .ab-li .zh{font-size:.94em}
 .applybar .ab-tel{font-size:17px;font-weight:750;color:#fff;letter-spacing:.01em;display:block}
 .pillar .pimg{width:100%;height:104px;object-fit:cover;display:block}
 .hire{border:1px solid var(--rule);border-radius:11px;padding:13px 15px;background:var(--brand-tint-2);display:flex;flex-direction:column}
@@ -1085,6 +1091,7 @@ body.editing svg .draw{stroke-dashoffset:0!important;animation:none!important}
       <div>
         <span class="ab-lab"><span class="en">Apply</span><span class="zh">简历投递</span></span>
         <a class="ab-mail" href="mailto:92337@runjian.com">92337@runjian.com</a>
+        <a class="ab-li" href="https://www.linkedin.com/in/cecile-zhang-qiong" target="_blank" rel="noopener"><svg class="liico" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg><span><span class="en">Or message me on LinkedIn</span><span class="zh">也可以 LinkedIn 私信我</span></span></a>
       </div>
       <div>
         <span class="ab-lab"><span class="en">Phone</span><span class="zh">电话</span></span>
