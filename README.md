@@ -1,6 +1,12 @@
 # ASEAN AI Innovation Center · 东盟AI创新中心
 
-Runjian (M) Sdn Bhd — bilingual briefing deck, 13 slides.
+Runjian (M) Sdn Bhd — bilingual briefing deck, 17 slides.
+
+This is the independent V4 Malaysia-facing colour revision. The original
+Desktop folder and previous drafts are unchanged. V4 preserves the V3 layout,
+all content, embedded images, keyboard controls, language switching and
+edit/export mode, while using a brighter Malaysia Digital-inspired royal blue,
+ASEAN teal, white, and limited tropical yellow/coral accents.
 
 A single self-contained HTML page. All images are embedded; no external
 requests, no build step, no dependencies. Works online or offline.
@@ -36,7 +42,3 @@ Phones in portrait get a rotate prompt; landscape shows the deck full size.
 
 Press `E`, click text to edit, then **导出 HTML**. Replace `index.html` with the
 exported file, then commit and push.
-
-## Still to fill in
-
-- `__SITE_URL__` in the meta tags, per step 2 above
